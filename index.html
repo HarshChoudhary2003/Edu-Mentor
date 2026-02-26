@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduMentor | Premium Career Mentorship Platform</title>
+    <meta name="description"
+        content="Connect with top-tier volunteer professionals for free career guidance and expert mentorship. Unlock your full potential with EduMentor.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div id="magic-cursor"></div>
+    <div id="mesh-bg"></div>
+    <div id="page-loader">
+        <div class="loader-circle"></div>
+        <span>EduMentor</span>
+    </div>
+    <div id="activity-ticker" class="activity-ticker"></div>
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">EduMentor</a>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="mentors.html">Mentors</a></li>
+                    <li><a href="book-session.html">Book Session</a></li>
+                    <li><a href="resources.html">Resources</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><button id="theme-toggle" aria-label="Toggle Dark Mode"><i class="fas fa-moon"></i></button>
+                    </li>
+                    <li class="mobile-menu-btn" style="display: none;"><i class="fas fa-bars"></i></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-banner">
+            <div class="container" style="position: relative;">
+                <!-- Floating Decorative Icons -->
+                <i class="fas fa-code floating-icon"
+                    style="position: absolute; top: -50px; left: 0; font-size: 2.5rem; color: var(--primary); opacity: 0.2;"></i>
+                <i class="fas fa-brain floating-icon"
+                    style="position: absolute; bottom: 10%; right: -5%; font-size: 3.5rem; color: var(--secondary); opacity: 0.2; animation-delay: -2s;"></i>
+                <i class="fas fa-chart-line floating-icon"
+                    style="position: absolute; top: 30%; left: -8%; font-size: 3rem; color: var(--accent); opacity: 0.2; animation-delay: -4s;"></i>
+
+                <div class="hero-content">
+                    <h1 class="hero-title">Unlock Your Potential with <span>EduMentor</span></h1>
+                    <p class="hero-subtitle">Bridging the gap between ambitious students and industry experts through
+                        one-on-one professional mentorship.</p>
+                    <div class="hero-buttons">
+                        <a href="mentors.html" class="btn btn-primary">Find Your Mentor <i class="fas fa-arrow-right"
+                                style="margin-left: 8px;"></i></a>
+                        <button onclick="openMatchmaker()" class="btn btn-secondary"><i
+                                class="fas fa-wand-magic-sparkles" style="margin-right: 8px;"></i> Mentor
+                            Matchmaker</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="reveal" style="padding: 4rem 0; background: var(--muted);">
+            <div class="container">
+                <p
+                    style="text-align: center; color: var(--muted-foreground); margin-bottom: 2rem; font-weight: 600; text-transform: uppercase; letter-spacing: 2px; font-size: 0.75rem;">
+                    Trusted by students from</p>
+                <div class="trusted-logos">
+                    <i class="fab fa-google" title="Google"></i>
+                    <i class="fab fa-amazon" title="Amazon"></i>
+                    <i class="fab fa-microsoft" title="Microsoft"></i>
+                    <i class="fab fa-apple" title="Apple"></i>
+                    <i class="fab fa-meta" title="Meta"></i>
+                </div>
+            </div>
+        </section>
+
+        <section class="mission-section reveal">
+            <div class="container">
+                <h2 class="section-title">Empowering the Next Generation</h2>
+                <p class="mission-description">
+                    We believe that quality career guidance should be accessible to everyone. EduMentor is a
+                    community-driven platform where experienced professionals volunteer their time to guide students
+                    toward successful, fulfilling careers.
+                </p>
+            </div>
+        </section>
+
+        <section class="stats-section">
+            <div class="container">
+                <div class="stats-grid"
+                    style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem;">
+                    <div class="stat-item reveal">
+                        <i class="fas fa-users-viewfinder"
+                            style="font-size: 2.5rem; color: var(--primary); margin-bottom: 1rem;"></i>
+                        <div class="counter" data-target="850"
+                            style="font-size: 2.5rem; font-weight: 800; color: var(--foreground);">0</div>
+                        <p class="stat-label">Verified Mentors</p>
+                    </div>
+                    <div class="stat-item reveal" style="transition-delay: 0.2s;">
+                        <i class="fas fa-graduation-cap"
+                            style="font-size: 2.5rem; color: var(--secondary); margin-bottom: 1rem;"></i>
+                        <div class="counter" data-target="2400"
+                            style="font-size: 2.5rem; font-weight: 800; color: var(--foreground);">0</div>
+                        <p class="stat-label">Students Mentored</p>
+                    </div>
+                    <div class="stat-item reveal" style="transition-delay: 0.4s;">
+                        <i class="fas fa-calendar-check"
+                            style="font-size: 2.5rem; color: var(--accent); margin-bottom: 1rem;"></i>
+                        <div class="counter" data-target="5600"
+                            style="font-size: 2.5rem; font-weight: 800; color: var(--foreground);">0</div>
+                        <p class="stat-label">Sessions Completed</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="roadmap-section reveal">
+            <div class="container">
+                <h2 class="section-title">Your Path to <span>Success</span></h2>
+                <div class="roadmap-container" style="max-width: 800px; margin: 0 auto;">
+                    <div class="roadmap-item">
+                        <div class="roadmap-number">1</div>
+                        <div class="roadmap-content">
+                            <h3>Choose Your Mentor</h3>
+                            <p>Browse through our verified experts or use our Quiz to find your perfect match based on
+                                your goals.</p>
+                        </div>
+                    </div>
+                    <div class="roadmap-item">
+                        <div class="roadmap-number">2</div>
+                        <div class="roadmap-content">
+                            <h3>Book a Free Session</h3>
+                            <div style="display: flex; gap: 0.5rem; margin-top: 0.5rem;">
+                                <span
+                                    style="font-size: 0.75rem; color: var(--secondary); background: var(--muted); padding: 2px 8px; border-radius: 10px;">Instant
+                                    Approval</span>
+                            </div>
+                            <p>Schedule a 1-on-1 video call at a time that works for you. No hidden fees, strictly
+                                impact-driven.</p>
+                        </div>
+                    </div>
+                    <div class="roadmap-item">
+                        <div class="roadmap-number">3</div>
+                        <div class="roadmap-content">
+                            <h3>Execute & Iterate</h3>
+                            <p>Follow the actionable roadmap provided by your mentor. Get feedback on resumes,
+                                interviews, or technical skills.</p>
+                        </div>
+                    </div>
+                    <div class="roadmap-item">
+                        <div class="roadmap-number">4</div>
+                        <div class="roadmap-content">
+                            <h3>Join the Alumni</h3>
+                            <p>Once you land your dream role, join our network to guide the next generation of students.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="spotlight-section reveal">
+            <div class="container">
+                <div class="card spotlight-card">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=400"
+                        alt="Mentor of the Month" class="spotlight-image">
+                    <div>
+                        <span
+                            style="background: rgba(255,255,255,0.2); padding: 4px 12px; border-radius: 20px; font-size: 0.8rem; font-weight: 700; letter-spacing: 1px;">MENTOR
+                            OF THE MONTH</span>
+                        <h2 style="font-size: 2.5rem; margin: 1rem 0;">Dr. Elena Rodriguez</h2>
+                        <p style="font-size: 1.1rem; opacity: 0.9; margin-bottom: 2rem;">"My goal is to make Silicon
+                            Valley expertise accessible to every student, regardless of their background or geography."
+                        </p>
+                        <a href="book-session.html?mentorId=1" class="btn"
+                            style="background: white; color: var(--primary); font-weight: 700;">Book a Session with
+                            Elena</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="benefits-section reveal">
+            <div class="container">
+                <h2 class="section-title">Explore Our Features</h2>
+                <div class="benefits-grid"
+                    style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+                    <div class="card card-3d">
+                        <i class="fas fa-shield-halved"
+                            style="font-size: 2rem; color: var(--primary); margin-bottom: 1.5rem;"></i>
+                        <h3>Verified Experts</h3>
+                        <p>All our mentors undergo a rigorous verification process to ensure you receive the highest
+                            quality guidance.</p>
+                    </div>
+                    <div class="card card-3d">
+                        <i class="fas fa-bolt"
+                            style="font-size: 2rem; color: var(--secondary); margin-bottom: 1.5rem;"></i>
+                        <h3>Instant Scheduling</h3>
+                        <p>Book sessions directly through our platform with integrated calendars and zero wait times.
+                        </p>
+                    </div>
+                    <div class="card card-3d">
+                        <i class="fas fa-universal-access"
+                            style="font-size: 2rem; color: var(--accent); margin-bottom: 1.5rem;"></i>
+                        <h3>100% Free</h3>
+                        <p>We are committed to keeping mentorship free for students, supported by our amazing volunteer
+                            network.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonials-section reveal">
+            <div class="container">
+                <h2 class="section-title">Voices of Success</h2>
+                <div class="testimonial-slider card" style="text-align: left;">
+                    <div class="testimonial-item active">
+                        <p class="testimonial-text">"The guidance I received from my mentor at EduMentor was pivotal in
+                            landing my first job at a top tech firm. I couldn't have done it without their support."</p>
+                        <div style="display: flex; align-items: center; gap: 1rem; margin-top: 1.5rem;">
+                            <div style="width: 48px; height: 48px; border-radius: 50%; background: var(--muted);"></div>
+                            <div>
+                                <h4 style="font-weight: 700;">Sarah Jenkins</h4>
+                                <p style="font-size: 0.875rem; color: var(--muted-foreground);">Software Engineer at
+                                    TechFlow</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-dots"></div>
+            </div>
+        </section>
+        <section class="faq-section reveal" style="padding: 8rem 0;">
+            <div class="container">
+                <div style="text-align: center; margin-bottom: 4rem;">
+                    <h2 class="section-title">Common <span>Questions</span></h2>
+                    <p style="color: var(--muted-foreground);">Everything you need to know about the EduMentor platform.
+                    </p>
+                </div>
+                <div style="max-width: 800px; margin: 0 auto;">
+                    <div class="faq-item">
+                        <div class="faq-header">Is mentorship really free? <i class="fas fa-chevron-down"></i></div>
+                        <div class="faq-content">Yes, 100%. Our mentors are volunteer professionals who believe in
+                            giving back to the student community. There are no hidden fees or subscriptions.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-header">How long are the sessions? <i class="fas fa-chevron-down"></i></div>
+                        <div class="faq-content">Standard sessions are 45 minutes long, but this can vary depending on
+                            the mentor's availability and your specific needs.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-header">Can I book multiple mentors? <i class="fas fa-chevron-down"></i></div>
+                        <div class="faq-content">Absolutely! You can connect with different experts to get diverse
+                            perspectives on your career journey.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-header">Do I need to prepare anything? <i class="fas fa-chevron-down"></i></div>
+                        <div class="faq-content">We recommend having 2-3 specific questions or a resume/portfolio ready
+                            to make the most of your 1-on-1 time.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-wave">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120"
+                preserveAspectRatio="none">
+                <path
+                    d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"
+                    class="shape-fill"></path>
+            </svg>
+        </div>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">EduMentor</a>
+                    <p>Empowering the next generation through high-impact mentorship. Join our community of 50,000+
+                        members today.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-item"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-item"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-item"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-item"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Platform</h4>
+                    <ul class="footer-links">
+                        <li><a href="mentors.html">Find a Mentor</a></li>
+                        <li><a href="book-session.html">Book Session</a></li>
+                        <li><a href="resources.html">Resource Library</a></li>
+                        <li><a href="#">Success Stories</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">Our Vision</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col newsletter">
+                    <h4 class="footer-title">Stay Inspired</h4>
+                    <p>Join our newsletter for weekly career insights.</p>
+                    <form class="footer-form">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit" class="btn-send"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 EduMentor Platform. Crafted with <i class="fas fa-heart" style="color: #ef4444;"></i> for
+                    learners everywhere.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="toast-container"></div>
+
+    <!-- Matchmaker Modal -->
+    <div id="matchmaker-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button" onclick="closeMatchmaker()">&times;</span>
+            <div id="quiz-container">
+                <!-- Step 1 -->
+                <div class="quiz-step active" data-step="1">
+                    <h2 style="margin-bottom: 1rem;">What is your primary goal?</h2>
+                    <p style="margin-bottom: 2rem; color: var(--muted-foreground);">Help us narrow down the best expert
+                        for you.</p>
+                    <button class="quiz-option" onclick="nextQuizStep(1, 'Tech')">Landed a role in Software
+                        Engineering</button>
+                    <button class="quiz-option" onclick="nextQuizStep(1, 'Design')">Mastering UI/UX & Product
+                        Design</button>
+                    <button class="quiz-option" onclick="nextQuizStep(1, 'Finance')">Entering Finance & Data
+                        Analytics</button>
+                </div>
+                <!-- Step 2 -->
+                <div class="quiz-step" data-step="2">
+                    <h2 style="margin-bottom: 1rem;">Experience Level?</h2>
+                    <button class="quiz-option" onclick="nextQuizStep(2, 'Beginner')">Complete Beginner /
+                        Student</button>
+                    <button class="quiz-option" onclick="nextQuizStep(2, 'Career Switcher')">Career Switcher</button>
+                </div>
+                <!-- Loading -->
+                <div class="quiz-step" data-step="loading">
+                    <i class="fas fa-spinner fa-spin"
+                        style="font-size: 3rem; color: var(--primary); margin: 2rem 0;"></i>
+                    <h2>Matching you with experts...</h2>
+                </div>
+                <!-- Results -->
+                <div class="quiz-step" data-step="result">
+                    <div id="quiz-result-content"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

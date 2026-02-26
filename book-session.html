@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Session | EduMentor</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .form-group {
+            margin-bottom: 1.5rem;
+            text-align: left;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            font-size: 0.875rem;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            border-radius: var(--radius);
+            border: 1px solid var(--border);
+            background: var(--muted);
+            color: var(--foreground);
+            font-family: inherit;
+            transition: var(--transition);
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 4px var(--ring);
+        }
+    </style>
+</head>
+
+<body>
+    <div id="magic-cursor"></div>
+    <div id="mesh-bg"></div>
+    <div id="page-loader">
+        <div class="loader-circle"></div>
+        <span>EduMentor</span>
+    </div>
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">EduMentor</a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="mentors.html">Mentors</a></li>
+                    <li><a href="book-session.html" class="active">Book Session</a></li>
+                    <li><a href="resources.html">Resources</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><button id="theme-toggle" aria-label="Toggle Dark Mode"><i class="fas fa-moon"></i></button>
+                    </li>
+                    <li class="mobile-menu-btn" style="display: none;"><i class="fas fa-bars"></i></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main style="padding-top: 8rem;">
+        <section class="container" style="max-width: 600px;">
+            <div class="card reveal">
+                <h1 style="font-size: 2rem; margin-bottom: 1rem; text-align: center;">Book Your <span>Session</span>
+                </h1>
+                <p style="color: var(--muted-foreground); text-align: center; margin-bottom: 2.5rem;">Fill out the
+                    details below as we'll connect you with your chosen mentor.</p>
+
+                <form id="bookingForm">
+                    <div class="form-group">
+                        <label for="studentName">Full Name</label>
+                        <input type="text" id="studentName" class="form-control" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="studentEmail">Email Address</label>
+                        <input type="email" id="studentEmail" class="form-control" placeholder="john@example.com"
+                            required>
+                    </div>
+                    <div class="form-group">
+                        <label for="mentorSelect">Select Mentor</label>
+                        <select id="mentorSelect" class="form-control">
+                            <option value="1">Dr. Elena Rodriguez (Software Engineering)</option>
+                            <option value="2">Marcus Thorne (Finance & Fintech)</option>
+                            <option value="3">Sophia Chen (Product Design)</option>
+                            <option value="4">James Wilson (Data Science)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="topic">Session Topic</label>
+                        <textarea id="topic" class="form-control" rows="3"
+                            placeholder="What would you like to discuss?"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%; padding: 1rem;">Confirm
+                        Booking</button>
+                    <p
+                        style="font-size: 0.75rem; color: var(--muted-foreground); text-align: center; margin-top: 1.5rem;">
+                        <i class="fas fa-info-circle"></i> Mentorship sessions are 100% free of charge.
+                    </p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-wave">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120"
+                preserveAspectRatio="none">
+                <path
+                    d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"
+                    class="shape-fill"></path>
+            </svg>
+        </div>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">EduMentor</a>
+                    <p>Take the next step in your career. Book a direct session with industry pros today.</p>
+                </div>
+                <div class="social-links" style="grid-column: span 2; justify-content: center; margin: 2rem 0;">
+                    <a href="#" class="social-item"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="social-item"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-item"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 EduMentor Platform. Secure your future.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

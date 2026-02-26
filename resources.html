@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Resources | EduMentor</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div id="magic-cursor"></div>
+    <div id="mesh-bg"></div>
+    <div id="page-loader">
+        <div class="loader-circle"></div>
+        <span>EduMentor</span>
+    </div>
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">EduMentor</a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="mentors.html">Mentors</a></li>
+                    <li><a href="book-session.html">Book Session</a></li>
+                    <li><a href="resources.html" class="active">Resources</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><button id="theme-toggle" aria-label="Toggle Dark Mode"><i class="fas fa-moon"></i></button>
+                    </li>
+                    <li class="mobile-menu-btn" style="display: none;"><i class="fas fa-bars"></i></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main style="padding-top: 8rem;">
+        <section class="container">
+            <div style="text-align: center; margin-bottom: 4rem;">
+                <h1 class="hero-title">Career <span>Resources</span></h1>
+                <p class="hero-subtitle">Downloadable guides and tools developed by our expert mentors.</p>
+            </div>
+
+            <div class="mentors-grid">
+                <div class="card reveal">
+                    <i class="fas fa-file-pdf" style="font-size: 2rem; color: #ef4444; margin-bottom: 1.5rem;"></i>
+                    <h3>Resume Templates</h3>
+                    <p style="color: var(--muted-foreground); margin-bottom: 2rem;">ATS-friendly templates designed to
+                        pass through any screening system.</p>
+                    <a href="./files/Amsterdam-Modern-Resume-Template.pdf" download class="btn btn-secondary"
+                        style="width: 100%;">Download Bundle</a>
+                </div>
+                <div class="card reveal" style="transition-delay: 0.1s;">
+                    <i class="fas fa-comments"
+                        style="font-size: 2rem; color: var(--primary); margin-bottom: 1.5rem;"></i>
+                    <h3>Interview Guide</h3>
+                    <p style="color: var(--muted-foreground); margin-bottom: 2rem;">Common behavioral questions and how
+                        to answer them using the STAR method.</p>
+                    <a href="./files/Interview-guide-web.pdf" download class="btn btn-secondary"
+                        style="width: 100%;">Download PDF</a>
+                </div>
+                <div class="card reveal" style="transition-delay: 0.2s;">
+                    <i class="fas fa-chart-line"
+                        style="font-size: 2rem; color: var(--secondary); margin-bottom: 1.5rem;"></i>
+                    <h3>Career Planning</h3>
+                    <p style="color: var(--muted-foreground); margin-bottom: 2rem;">A step-by-step workbook to map out
+                        your 5-year career trajectory.</p>
+                    <a href="./files/50 Activities for Developing Critical Thinking.pdf" download
+                        class="btn btn-secondary" style="width: 100%;">Explore Guide</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-wave">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120"
+                preserveAspectRatio="none">
+                <path
+                    d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"
+                    class="shape-fill"></path>
+            </svg>
+        </div>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">EduMentor</a>
+                    <p>Access high-quality career resources curated by our community of expert mentors. Your growth
+                        starts here.</p>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="mentors.html">Mentors</a></li>
+                        <li><a href="book-session.html">Book Session</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col newsletter">
+                    <h4 class="footer-title">Monthly Digest</h4>
+                    <p>New resources delivered to your inbox.</p>
+                    <form class="footer-form">
+                        <input type="email" placeholder="email@example.com" required>
+                        <button type="submit" class="btn-send"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 EduMentor Platform. Empowering learners globally.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

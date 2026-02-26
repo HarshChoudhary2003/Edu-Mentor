@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find a Mentor | EduMentor</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div id="magic-cursor"></div>
+    <div id="mesh-bg"></div>
+    <div id="page-loader">
+        <div class="loader-circle"></div>
+        <span>EduMentor</span>
+    </div>
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">EduMentor</a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="mentors.html" class="active">Mentors</a></li>
+                    <li><a href="book-session.html">Book Session</a></li>
+                    <li><a href="resources.html">Resources</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><button id="theme-toggle" aria-label="Toggle Dark Mode"><i class="fas fa-moon"></i></button>
+                    </li>
+                    <li class="mobile-menu-btn" style="display: none;"><i class="fas fa-bars"></i></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main style="padding-top: 8rem;">
+        <section class="container">
+            <div style="text-align: center; margin-bottom: 4rem;">
+                <h1 class="hero-title">Our Expert <span>Mentors</span></h1>
+                <p class="hero-subtitle">Connect with industry leaders dedicated to your professional growth.</p>
+
+                <div class="card" style="max-width: 600px; margin: 2rem auto; padding: 1.5rem;">
+                    <div style="position: relative;">
+                        <i class="fas fa-search"
+                            style="position: absolute; left: 1rem; top: 50%; transform: translateY(-50%); color: var(--muted-foreground);"></i>
+                        <input type="text" id="mentorSearch" placeholder="Search by name, industry, or expertise..."
+                            style="width: 100%; padding: 1rem 1rem 1rem 3rem; border-radius: var(--radius); border: 1px solid var(--border); background: var(--muted); color: var(--foreground); font-size: 1rem; transition: var(--transition);">
+                    </div>
+                </div>
+            </div>
+
+            <div id="mentor-grid" class="mentors-grid">
+                <!-- Dynamically populated by script.js -->
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-wave">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120"
+                preserveAspectRatio="none">
+                <path
+                    d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"
+                    class="shape-fill"></path>
+            </svg>
+        </div>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">EduMentor</a>
+                    <p>Connect with industry leaders. Our mentors come from the world's most innovative companies.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-item"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-item"><i class="fab fa-twitter"></i></a>
+                        <a href="contact.html" class="social-item"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Platform</h4>
+                    <ul class="footer-links">
+                        <li><a href="mentors.html">Find a Mentor</a></li>
+                        <li><a href="book-session.html">Book Session</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col newsletter">
+                    <h4 class="footer-title">Join the Community</h4>
+                    <p>Get notified when new mentors join.</p>
+                    <form class="footer-form">
+                        <input type="email" placeholder="Email address" required>
+                        <button type="submit" class="btn-send"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 EduMentor Platform. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
